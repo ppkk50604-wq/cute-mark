@@ -1,0 +1,415 @@
+.vip-wrap[data-v-26c54504] {
+    width: 100%;
+    min-height: 100vh;
+    background: #fff;
+    padding-bottom: 5rem;
+    position: relative;
+    z-index: 1;
+    padding-bottom: 20rem
+}
+
+.vip-wrap .pool-head[data-v-26c54504] {
+    padding-top: 13rem;
+    height: 57.8rem;
+    background: url(/lendlease/dist/img/1.ada336d8.png) no-repeat top/100% auto
+}
+
+.vip-wrap .pool-head .pool-tile[data-v-26c54504] {
+    font-family: TrebuchetMS;
+    font-weight: 700;
+    font-size: 4.8rem;
+    color: #fff;
+    text-align: center;
+    width: 80%;
+    margin: 0 auto
+}
+
+.vip-wrap .pool-head .pool-box[data-v-26c54504] {
+    width: fit-content;
+    min-width: 45rem;
+    background: #003b12;
+    border-radius: 2.4rem;
+    margin: 0 auto;
+    padding: 2rem;
+    margin-top: 5rem
+}
+
+.vip-wrap .pool-head .pool-box .amount[data-v-26c54504] {
+    background: linear-gradient(89.9919027098deg, #0d9849, #a8ff02);
+    font-size: 8rem;
+    font-family: HelveticaNeue;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    font-weight: 700
+}
+
+.vip-wrap .pool-head .pool-box .til[data-v-26c54504] {
+    font-size: 2.6rem;
+    color: #fff;
+    font-weight: 700
+}
+
+.vip-wrap .pool-body .task-til[data-v-26c54504] {
+    font-family: TsukuARdGothic;
+    font-weight: 700;
+    font-size: 4rem;
+    color: #000;
+    margin-top: 3rem
+}
+
+.vip-wrap .pool-body .task-box .task-item[data-v-26c54504] {
+    padding: 3rem
+}
+
+.vip-wrap .pool-body .task-box .task-item .item-title[data-v-26c54504] {
+    text-align: left;
+    font-weight: 700;
+    font-size: 2.4rem;
+    color: #000
+}
+
+.vip-wrap .pool-body .task-box .task-item .smallbox[data-v-26c54504] {
+    background: #f6f6f6;
+    padding: 2rem 3rem;
+    border-radius: 1.6rem;
+    margin-top: 1rem
+}
+
+.vip-wrap .pool-body .task-box .task-item .smallbox .Require[data-v-26c54504] {
+    font-weight: 700;
+    font-size: 3rem;
+    color: #000;
+    text-align: left
+}
+
+.vip-wrap .pool-body .task-box .task-item .smallbox .Require span[data-v-26c54504] {
+    color: red;
+    font-weight: 700
+}
+
+.vip-wrap .pool-body .task-box .task-item .smallbox .content[data-v-26c54504] {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 1rem
+}
+
+.vip-wrap .pool-body .task-box .task-item .smallbox .content .l-content[data-v-26c54504] {
+    text-align: left
+}
+
+.vip-wrap .pool-body .task-box .task-item .smallbox .content .l-content .top-people[data-v-26c54504] {
+    font-size: 3rem
+}
+
+.vip-wrap .pool-body .task-box .task-item .smallbox .content .l-content .top-people span[data-v-26c54504] {
+    font-weight: 700;
+    font-size: 3rem;
+    color: #03892b
+}
+
+.vip-wrap .pool-body .task-box .task-item .smallbox .content .l-content .top-tile[data-v-26c54504] {
+    font-weight: 400;
+    font-size: 2.8rem;
+    color: #000
+}
+
+.vip-wrap .pool-body .task-box .task-item .smallbox .content .r-btn[data-v-26c54504] {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 1rem 3rem;
+    border-radius: 1rem;
+    background: linear-gradient(90deg, #03892b, #003911)
+}
+
+.vip-wrap .pool-body .task-box .task-item .smallbox .content .r-btn p[data-v-26c54504] {
+    color: #fff;
+    font-weight: 700
+}
+
+.vip-wrap .pool-body .task-box .task-item .smallbox .content .r-btn img[data-v-26c54504] {
+    width: 4rem
+}
+
+.vip-wrap .pool-body .task-box .task-item .smallbox .content .rece-btn[data-v-26c54504] {
+    background: linear-gradient(270deg, #ffbf00, #ff8200)
+}
+
+.vip-wrap .pool-body .task-box .task-item .smallbox .content .unbtn[data-v-26c54504] {
+    background: #999
+}
+
+[data-v-26c54504] .nav-bars {
+    position: absolute;
+    width: 100%;
+    top: 2rem;
+    background: none
+}
+
+[data-v-26c54504] .nav-bars:after {
+    display: none
+}
+
+[data-v-26c54504] .nav-bars .van-nav-bar__left i,
+[data-v-26c54504] .nav-bars .van-nav-bar__title {
+    color: #fff;
+    font-size: 4rem;
+    font-weight: 700
+}
+
+[data-v-26c54504] .tabs-box {
+    transform: translateY(-4rem)
+}
+
+[data-v-26c54504] .tabs-box .van-tabs__wrap {
+    padding: 0 2rem;
+    margin: 0 auto;
+    width: 61rem;
+    height: 8.8rem;
+    background: #fff;
+    box-shadow: 0 .4rem 1rem 0 rgba(0, 0, 0, .06);
+    border-radius: 4.4rem
+}
+
+[data-v-26c54504] .tabs-box .van-tabs__wrap .van-tabs__nav {
+    justify-content: space-around;
+    align-items: center
+}
+
+[data-v-26c54504] .tabs-box .van-tabs__wrap .van-tabs__nav .van-tab {
+    height: 6rem;
+    flex: 0 0 16rem;
+    color: rgba(0, 0, 0, .5);
+    border-radius: 6rem;
+    padding: 0 0;
+    font-weight: 500
+}
+
+[data-v-26c54504] .tabs-box .van-tabs__wrap .van-tabs__nav .van-tab span {
+    font-size: 2.4rem
+}
+
+[data-v-26c54504] .tabs-box .van-tabs__wrap .van-tabs__nav .van-tab--active {
+    padding: 0 1.5rem;
+    background: #008d42;
+    color: #fff;
+    font-weight: 600
+}
+
+[data-v-26c54504] .tabs-box .van-tabs__wrap .van-tabs__nav .van-tabs__line {
+    display: none
+}
+
+[data-v-26c54504] .tabs-box .van-tabs__content {
+    margin-top: 3rem
+}
+
+[data-v-26c54504] .signupbox {
+    width: 67rem;
+    height: 26rem;
+    background: #fff;
+    border-radius: .8rem;
+    overflow-y: visible;
+    padding: 12rem 2rem 3rem
+}
+
+[data-v-26c54504] .signupbox .shapeimg {
+    width: 48.2rem;
+    height: 8.8rem;
+    background-size: cover;
+    position: absolute;
+    left: 0;
+    top: 0
+}
+
+[data-v-26c54504] .signupbox .shapeimg p {
+    font-size: 3rem;
+    color: #824600;
+    line-height: 7.4rem;
+    font-size: 4rem;
+    text-align: right;
+    padding-right: 3.6rem;
+    font-weight: 600
+}
+
+[data-v-26c54504] .signupbox .giftimg {
+    width: 138px;
+    height: auto;
+    position: absolute;
+    left: 20px;
+    top: -30px
+}
+
+[data-v-26c54504] .signupbox .receive {
+    display: flex;
+    align-items: center;
+    justify-content: space-around
+}
+
+[data-v-26c54504] .signupbox .receive .left {
+    text-align: left
+}
+
+[data-v-26c54504] .signupbox .receive .left span {
+    font-size: 3.8rem;
+    color: #ffa300;
+    font-weight: 600
+}
+
+[data-v-26c54504] .signupbox .receive .left p {
+    font-size: 2.4rem;
+    color: #a3a5a8;
+    font-weight: 500;
+    margin-top: 1rem
+}
+
+[data-v-26c54504] .signupbox .receive .btnive {
+    background: linear-gradient(270deg, red, #ff7549);
+    border-radius: 3rem;
+    font-size: 3rem;
+    color: #fff;
+    padding: 1.5rem 3rem;
+    font-weight: 500
+}
+
+[data-v-26c54504] .checkboxot {
+    width: 66rem;
+    height: 63.2rem;
+    padding: 23.5rem 3rem 0;
+    overflow-y: visible
+}
+
+[data-v-26c54504] .checkboxot .checkino {
+    font-size: 3.6rem;
+    font-weight: 600;
+    color: #000
+}
+
+[data-v-26c54504] .checkboxot .congratul {
+    margin-top: 3rem;
+    color: #666
+}
+
+[data-v-26c54504] .checkboxot .amountn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 2rem
+}
+
+[data-v-26c54504] .checkboxot .amountn img {
+    width: 6rem;
+    height: auto;
+    margin-right: .5rem
+}
+
+[data-v-26c54504] .checkboxot .amountn p {
+    font-size: 8rem;
+    color: #ff7b00;
+    font-weight: 600
+}
+
+[data-v-26c54504] .checkboxot .btnfirm {
+    background: #008d42;
+    color: #fff;
+    font-size: 3.5rem;
+    font-weight: 500;
+    width: 100%;
+    margin-top: 8rem;
+    padding: 2rem 0
+}
+
+[data-v-26c54504] .checkboxot .closebox {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    bottom: -10rem;
+    color: #fff;
+    font-size: 7rem
+}
+
+[data-v-26c54504] .receive-btn {
+    min-width: 58rem;
+    height: 8.6rem;
+    background: linear-gradient(270deg, #000, #414141);
+    border-radius: 4.3rem
+}
+
+[data-v-26c54504] .receive-btn .van-button__content .van-button__text {
+    color: #fff;
+    font-size: 3.4rem;
+    font-weight: 700
+}
+
+.btn-box[data-v-26c54504] {
+    transform: scale(.8);
+    position: fixed;
+    bottom: 10rem;
+    left: 50%;
+    transform: translateX(-50%)
+}
+
+.animate__heartBeat[data-v-26c54504] {
+    animation-iteration-count: infinite
+}
+
+[data-v-26c54504] .popup-success {
+    background: none
+}
+
+[data-v-26c54504] .popup-success .topcontent {
+    width: 61rem;
+    background: #fff;
+    padding: 3rem;
+    padding-bottom: 8rem;
+    border-radius: 4rem
+}
+
+[data-v-26c54504] .popup-success .topcontent .suc-img {
+    width: 18.8rem;
+    height: 18.7rem
+}
+
+[data-v-26c54504] .popup-success .topcontent .latest {
+    font-size: 3.8rem;
+    font-weight: 500;
+    font-weight: 700;
+    color: #333;
+    margin-bottom: 0
+}
+
+[data-v-26c54504] .popup-success .topcontent .imgsuc {
+    margin: 0 auto;
+    margin-top: 3rem
+}
+
+[data-v-26c54504] .popup-success .topcontent .imgsuc p {
+    font-size: 5rem;
+    font-weight: 400
+}
+
+[data-v-26c54504] .popup-success .topcontent .textui {
+    font-size: 2.8rem;
+    font-weight: 700;
+    color: #000;
+    text-align: center;
+    margin-top: 3rem
+}
+
+[data-v-26c54504] .popup-success .topcontent button {
+    width: 49.2rem;
+    height: 10rem;
+    background: #000;
+    border-radius: .8rem;
+    margin-top: 5rem;
+    font-weight: 700;
+    color: #fff;
+    border-radius: 4.4rem;
+    font-size: 3.6rem
+}
+
+[data-v-26c54504] .popup-success .imgclose {
+    width: 6.4rem;
+    height: 10.4rem
+}
